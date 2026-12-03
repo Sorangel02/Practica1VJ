@@ -1,0 +1,600 @@
+fileFormatVersion: 2
+guid: 7f6e8dec633affd47be1fef5b623e361
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4528248200944391152
+    second: "Monta\xF1as_0"
+  - first:
+      213: -1821044404465395891
+    second: "Monta\xF1as_1"
+  - first:
+      213: -2676967669271427723
+    second: "Monta\xF1as_2"
+  - first:
+      213: 4479848466765824652
+    second: "Monta\xF1as_3"
+  - first:
+      213: -1076841050550025471
+    second: "Monta\xF1as_4"
+  - first:
+      213: 3373257585473188327
+    second: "Monta\xF1as_5"
+  - first:
+      213: -265153431958528018
+    second: "Monta\xF1as_6"
+  - first:
+      213: 4910841495773841264
+    second: "Monta\xF1as_7"
+  - first:
+      213: -3263127230485702971
+    second: "Monta\xF1as_8"
+  - first:
+      213: -1346839311873577016
+    second: "Monta\xF1as_9"
+  - first:
+      213: -6940437451927016772
+    second: "Monta\xF1as_10"
+  - first:
+      213: 6589973352179313543
+    second: "Monta\xF1as_11"
+  - first:
+      213: -2588959769966063408
+    second: "Monta\xF1as_12"
+  - first:
+      213: 7277914893348721769
+    second: "Monta\xF1as_13"
+  - first:
+      213: 7536463274814886975
+    second: "Monta\xF1as_14"
+  - first:
+      213: 8094720652305732158
+    second: "Monta\xF1as_15"
+  - first:
+      213: 3927648910064971281
+    second: "Monta\xF1as_16"
+  - first:
+      213: -4551882686039060438
+    second: "Monta\xF1as_17"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Monta\xF1as_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 534
+        width: 76
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c68efb04e6821c0800000000000000
+      internalID: -4528248200944391152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Monta\xF1as_1"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2172
+        height: 599
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4790af23c95ab6e0800000000000000
+      internalID: -1821044404465395891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Monta\xF1as_2"
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 510
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5750fd5861089dad0800000000000000
+      internalID: -2676967669271427723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Monta\xF1as_3"
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 522
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82c72df17e9b2e30800000000000000
+      internalID: 4479848466765824652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Monta\xF1as_4"
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 516
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103486615ca4e01f0800000000000000
+      internalID: -1076841050550025471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Monta\xF1as_5"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 500
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e17506d6e730de20800000000000000
+      internalID: 3373257585473188327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Monta\xF1as_6"
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 522
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefd225cb5cf15cf0800000000000000
+      internalID: -265153431958528018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Monta\xF1as_7"
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 520
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07709d75250d62440800000000000000
+      internalID: 4910841495773841264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Monta\xF1as_8"
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 516
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6def9921b07b2d0800000000000000
+      internalID: -3263127230485702971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Monta\xF1as_9"
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 497
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf6e3e18c01f4de0800000000000000
+      internalID: -1346839311873577016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Monta\xF1as_10"
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 520
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbaa214d8ec9eaf90800000000000000
+      internalID: -6940437451927016772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Monta\xF1as_11"
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 505
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b20ff39d9447b50800000000000000
+      internalID: 6589973352179313543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Monta\xF1as_12"
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 506
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0556d5eca221cd0800000000000000
+      internalID: -2588959769966063408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Monta\xF1as_13"
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 496
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96453931909500560800000000000000
+      internalID: 7277914893348721769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Monta\xF1as_14"
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 498
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f345e162b65e69860800000000000000
+      internalID: 7536463274814886975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Monta\xF1as_15"
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 474
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3293bcab89365070800000000000000
+      internalID: 8094720652305732158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Monta\xF1as_16"
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 476
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e6fd6cfdfc18630800000000000000
+      internalID: 3927648910064971281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Monta\xF1as_17"
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 449
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20146f50d674d0c0800000000000000
+      internalID: -4551882686039060438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Monta\xF1as_0": -4528248200944391152
+      "Monta\xF1as_1": -1821044404465395891
+      "Monta\xF1as_10": -6940437451927016772
+      "Monta\xF1as_11": 6589973352179313543
+      "Monta\xF1as_12": -2588959769966063408
+      "Monta\xF1as_13": 7277914893348721769
+      "Monta\xF1as_14": 7536463274814886975
+      "Monta\xF1as_15": 8094720652305732158
+      "Monta\xF1as_16": 3927648910064971281
+      "Monta\xF1as_17": -4551882686039060438
+      "Monta\xF1as_2": -2676967669271427723
+      "Monta\xF1as_3": 4479848466765824652
+      "Monta\xF1as_4": -1076841050550025471
+      "Monta\xF1as_5": 3373257585473188327
+      "Monta\xF1as_6": -265153431958528018
+      "Monta\xF1as_7": 4910841495773841264
+      "Monta\xF1as_8": -3263127230485702971
+      "Monta\xF1as_9": -1346839311873577016
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
