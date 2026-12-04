@@ -30,8 +30,9 @@ public class PlayerController : MonoBehaviour
 
     // Variables para controlar la aparición de la Super Gema Legendaria
     public GameObject superGemaLegendaria;
-    private int totalGemasNormales = 13;
+    public int totalGemasNormales = 40;
 
+    public bool GemaLegendariaRecogida { get; private set; }
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -164,6 +165,9 @@ public class PlayerController : MonoBehaviour
             {
                 // La gema legendaria otorga 10 puntos
                 gemasRecogidas += 10;
+
+                // Confirmar que el jugador recogió la gema legendaria
+                GemaLegendariaRecogida = true;
             }
             else
             {

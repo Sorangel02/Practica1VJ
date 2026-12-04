@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class SimpleEnemy : MonoBehaviour
@@ -22,11 +23,15 @@ public class SimpleEnemy : MonoBehaviour
 
     void Update()
     {
-        currentDistance = Vector2.Distance(transform.position, startingPosition);
         if (movingRight)
         {
-            transform.Translate(Vector2.right * speed * Time.deltaTime);
-            if (Vector2.Distance(transform.position, startingPosition) >= distance)
+            transform.position = Vector3.MoveTowards(
+                transform.position,
+                rightPosition,
+                speed * Time.deltaTime
+            );
+
+            if (transform.position.x >= rightPosition.x)
             {
                 movingRight = false;
                 Flip();
@@ -34,13 +39,24 @@ public class SimpleEnemy : MonoBehaviour
         }
         else
         {
-            transform.Translate(Vector2.left * speed * Time.deltaTime);
-            if (Vector2.Distance(transform.position, startingPosition) >= distance)
+            transform.position = Vector3.MoveTowards(
+                transform.position,
+                leftPosition,
+                speed * Time.deltaTime
+            );
+
+            if (transform.position.x <= leftPosition.x)
             {
                 movingRight = true;
                 Flip();
             }
         }
+
+        currentPosition = transform.position;
+        currentDistance = Vector2.Distance(
+            transform.position,
+            startingPosition
+        );
     }
 
     void Flip()
