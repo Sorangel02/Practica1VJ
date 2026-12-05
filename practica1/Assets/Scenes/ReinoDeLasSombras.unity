@@ -1035,7 +1035,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 2
+  m_GravityScale: 3
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -1116,7 +1116,7 @@ Transform:
   m_GameObject: {fileID: 215252432}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -25.5, y: -11.1, z: 0}
+  m_LocalPosition: {x: -45.23, y: -11.78, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1134,8 +1134,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9558940d09f162a4f838f6ae18e5671d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  speed: 10
-  jumpForce: 15
+  speed: 15
+  jumpForce: 17
   rayLength: 2.2
   groundLayer:
     serializedVersion: 2
@@ -1438,7 +1438,7 @@ Transform:
   m_GameObject: {fileID: 245128128}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 229, y: -2.1, z: 0}
+  m_LocalPosition: {x: 229.09, y: -2.36, z: 0}
   m_LocalScale: {x: 0.5, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1762,7 +1762,7 @@ Transform:
   m_GameObject: {fileID: 295482905}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 35, y: 0, z: 0}
+  m_LocalPosition: {x: 125, y: 0, z: 0}
   m_LocalScale: {x: 17, y: 8, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1915,7 +1915,7 @@ Transform:
   m_GameObject: {fileID: 303249707}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 236.2, y: 7.3, z: 0}
+  m_LocalPosition: {x: 235.69, y: 7.21, z: 0}
   m_LocalScale: {x: 0.5, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2887,7 +2887,7 @@ Transform:
   m_GameObject: {fileID: 450716175}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -5, z: 0}
+  m_LocalPosition: {x: 20, y: -5, z: 0}
   m_LocalScale: {x: 12, y: 12, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3403,7 +3403,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4279900698
+    rgba: 4294952424
   m_fontColor: {r: 0.9098039, g: 0.77254903, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -3896,8 +3896,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9c487b7f7b537924eafd4e517cffd946, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  speed: 4
-  distance: 5
+  speed: 10
+  distance: 20
   rightPosition: {x: 0, y: 0, z: 0}
   leftPosition: {x: 0, y: 0, z: 0}
   currentPosition: {x: 0, y: 0, z: 0}
@@ -4044,7 +4044,7 @@ Transform:
   m_GameObject: {fileID: 855930309}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 58.4, y: -12.1, z: 0}
+  m_LocalPosition: {x: 67, y: -12.3, z: 0}
   m_LocalScale: {x: 0.8, y: 0.8, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4322,7 +4322,7 @@ Transform:
   m_GameObject: {fileID: 914947531}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 243.2, y: -4.7, z: 0}
+  m_LocalPosition: {x: 243.03, y: -4.7, z: 0}
   m_LocalScale: {x: 0.5, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5216,8 +5216,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   player: {fileID: 215252436}
-  detectionRange: 25
-  speed: 4
+  detectionRange: 30
+  speed: 3
   evitarObstaculos: 1
   groundLayer:
     serializedVersion: 2
@@ -6166,7 +6166,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9c487b7f7b537924eafd4e517cffd946, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  speed: 6
+  speed: 8
   distance: 5
   rightPosition: {x: 0, y: 0, z: 0}
   leftPosition: {x: 0, y: 0, z: 0}
@@ -6314,7 +6314,7 @@ Transform:
   m_GameObject: {fileID: 1198373336}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 224.8, y: -1.4, z: 0}
+  m_LocalPosition: {x: 224.93, y: -2, z: 0}
   m_LocalScale: {x: 0.8, y: 0.8, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6903,7 +6903,7 @@ Transform:
   m_GameObject: {fileID: 1384831355}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 35, y: 12, z: 0}
+  m_LocalPosition: {x: 125, y: 12, z: 0}
   m_LocalScale: {x: 18, y: 10, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6958,7 +6958,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   player: {fileID: 215252436}
-  detectionRange: 60
+  detectionRange: 30
   speed: 3
   evitarObstaculos: 1
   groundLayer:
@@ -7009,7 +7009,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.5, y: 1}
   m_EdgeRadius: 0
 --- !u!50 &1411336017
 Rigidbody2D:
@@ -7107,7 +7107,7 @@ Transform:
   m_GameObject: {fileID: 1411336014}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 24.3, y: 11.9, z: 0}
+  m_LocalPosition: {x: -53.7, y: 21.1, z: 0}
   m_LocalScale: {x: 0.8, y: 0.8, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7461,8 +7461,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4279900698
-  m_fontColor: {r: 0.9098039, g: 0.77254903, b: 1, a: 1}
+    rgba: 4278255360
+  m_fontColor: {r: 0, g: 1, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -7967,6 +7967,7 @@ MonoBehaviour:
   mensajeGemasFaltantes: {fileID: 556360917}
   cambiarNivel: 0
   siguienteEscena: ReinoDeLasSombras
+  tiempoEspera: 3
 --- !u!1 &1588375709
 GameObject:
   m_ObjectHideFlags: 0
@@ -8022,8 +8023,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9c487b7f7b537924eafd4e517cffd946, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  speed: 6
-  distance: 6
+  speed: 15
+  distance: 15
   rightPosition: {x: 0, y: 0, z: 0}
   leftPosition: {x: 0, y: 0, z: 0}
   currentPosition: {x: 0, y: 0, z: 0}
@@ -22343,8 +22344,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9c487b7f7b537924eafd4e517cffd946, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  speed: 6
-  distance: 5
+  speed: 15
+  distance: 25
   rightPosition: {x: 0, y: 0, z: 0}
   leftPosition: {x: 0, y: 0, z: 0}
   currentPosition: {x: 0, y: 0, z: 0}
@@ -22491,7 +22492,7 @@ Transform:
   m_GameObject: {fileID: 1898264785}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 131.6, y: -12.5, z: 0}
+  m_LocalPosition: {x: 152.6, y: -12.1, z: 0}
   m_LocalScale: {x: 0.8, y: 0.8, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

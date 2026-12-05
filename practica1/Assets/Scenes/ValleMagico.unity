@@ -3121,7 +3121,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   player: {fileID: 215252436}
   detectionRange: 60
-  speed: 3
+  speed: 2.5
   evitarObstaculos: 0
   groundLayer:
     serializedVersion: 2
